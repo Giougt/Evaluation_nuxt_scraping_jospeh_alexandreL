@@ -20,6 +20,8 @@ const value = ref(true)
     <div>
       <UCheckbox v-model="value" />
     </div>
+    <UButton>Ajouter favori</UButton>
+    <UButton>Retirer favori</UButton>
   </div>
 </template>
 
