@@ -1,5 +1,5 @@
 # internship-review-vue
-
+## Alexandre LOGUT Joseph PIERRE 
 Monorepo « recherche de stages » : Vue 3 (Vite) + Nuxt 4. Même API partagée (json-server).
 
 ## Structure
